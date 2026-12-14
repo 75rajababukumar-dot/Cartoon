@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Raja" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#050508</item>
+        <item name="android:statusBarColor">#050508</item>
+        <item name="android:navigationBarColor">#050508</item>
+    </style>
+</resources>
